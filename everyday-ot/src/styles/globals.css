@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  color: #0f1a24;
+  background-color: #f7fbfd;
+  font-family: "Outfit", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont,
+    "Helvetica Neue", sans-serif;
+  scroll-behavior: smooth;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: #f7fbfd;
+  color: #0f1a24;
+}
+
+a {
+  color: inherit;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+*:focus-visible {
+  outline: 3px solid #2a9ebf;
+  outline-offset: 4px;
+}
